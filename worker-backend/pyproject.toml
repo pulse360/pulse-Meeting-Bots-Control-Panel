@@ -37,7 +37,7 @@ grpcio-tools = "1.62"
 django-socio-grpc = "0.23.1"
 django-restql = "^0.16.2"
 django-dirtyfields = "^1.9.6"
-authlib = "^1.5.1"
+authlib = "^1.6.6"
 
 
 [build-system]
